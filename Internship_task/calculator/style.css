@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #ffffff;
+}
+
+.calculator {
+    background: linear-gradient(to bottom, #6699ff 0%, #99ccff 100%);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(25, 118, 210, 0.3);
+    width: 340px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.display {
+    margin-bottom: 25px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+#display {
+    width: 100%;
+    height: 70px;
+    border: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-size: 2.5rem;
+    text-align: right;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    padding: 18px;
+    font-size: 1.3rem;
+    border: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.operator {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.operator:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+button[data-value="AC"] {
+    background: rgba(255, 59, 48, 0.2);
+    color: #ffffff;
+}
+
+button[data-value="AC"]:hover {
+    background: rgba(255, 59, 48, 0.3);
+}
+
+button[data-value="="] {
+    background: rgba(52, 199, 89, 0.2);
+    color: #ffffff;
+}
+
+button[data-value="="]:hover {
+    background: rgba(52, 199, 89, 0.3);
+}

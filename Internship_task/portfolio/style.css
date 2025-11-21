@@ -1,0 +1,319 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #fefaf5, #ffe3d8);
+  color: #333;
+  scroll-behavior: smooth;
+  line-height: 1.6;
+  transition: background 0.5s, color 0.5s;
+}
+
+
+header {
+  background: linear-gradient(135deg, #4b2cff 0%, #7c3aed 100%);
+  color: #fff;
+  padding: 12px 5%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 6px 18px rgba(12,10,40,0.12);
+}
+
+.nav-wrap{
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.logo{
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+  text-decoration: none;
+}
+
+.menu-btn{
+  display: none;
+  width: 46px;
+  height: 40px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.menu-icon{display:inline-block;width:20px;height:2px;background:#fff;position:relative}
+.menu-icon::before,.menu-icon::after{content:'';position:absolute;left:0;width:20px;height:2px;background:#fff;transition:transform .2s}
+.menu-icon::before{top:-6px}
+.menu-icon::after{top:6px}
+
+.nav-list{display:flex;gap:22px;list-style:none;align-items:center}
+.nav-list a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background .18s, color .18s;
+}
+.nav-list a:hover{background:rgba(255,255,255,0.08)}
+
+
+.theme-toggle{background:transparent;border:1px solid rgba(255,255,255,0.12);border-radius:10px;padding:8px 10px;color:#fff;cursor:pointer}
+.theme-toggle:hover{background:rgba(255,255,255,0.06)}
+
+
+body.menu-open .nav{position:fixed;inset:70px 0 0 0;background:#fff;padding:20px;box-shadow:0 20px 40px rgba(2,6,23,0.08)}
+body.menu-open .nav-list{display:flex;flex-direction:column;align-items:center;gap:18px}
+body.menu-open .nav-list a{color:#0f172a;padding:12px 18px;border-radius:12px}
+
+@media (max-width: 880px){
+  .nav-list{display:none}
+  .menu-btn{display:flex}
+}
+
+@media (max-width: 480px){
+  header{padding:12px}
+  .logo{font-size:1.1rem}
+}
+
+/* 👩 About Section */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 60px;
+  background: #fff;
+  flex-wrap: wrap;
+}
+
+.about img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  margin-right: 40px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.about img:hover {
+  transform: scale(1.05);
+}
+
+.about-text {
+  max-width: 600px;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #4b2cff;
+}
+
+.skills {
+  background: #faf6ff;
+  padding: 70px 50px;
+  text-align: center;
+}
+
+.skills h2 {
+  color: #4b2cff;
+  margin-bottom: 30px;
+}
+
+.skill-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.skill {
+  background: #fff;
+  border: 2px solid var(--primary);
+  padding: 12px 22px;
+  border-radius: 14px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 6px 18px rgba(12,10,40,0.04);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.skill i {
+  font-size: 1.25rem;
+  color: var(--primary);
+}
+
+.skill:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(12,10,40,0.08);
+  border-color: var(--primary-dark);
+}
+
+
+.projects {
+  background: #fff;
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.project-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.project-card {
+  background: #f9f9ff;
+  border-radius: 12px;
+  width: 300px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* Resume */
+.resume {
+  background: #faf6ff;
+  text-align: center;
+  padding: 70px 50px;
+}
+
+.resume .btn {
+  background: #4b2cff;
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.resume .btn:hover {
+  background: #ffd700;
+  color: #333;
+}
+
+.contact {
+  background: #fff;
+  text-align: center;
+  padding: 70px 50px;
+}
+
+.contact a {
+  color: #4b2cff;
+  text-decoration: none;
+}
+
+footer {
+  background: #4b2cff;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.slide-up {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.slide-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+body.dark {
+  background: #0b1020;
+  color: #e6eef8;
+}
+
+body.dark header {
+  background: linear-gradient(135deg,#0f1724,#111827);
+  box-shadow: none;
+}
+
+body.dark .nav-list a { color: rgba(230,238,248,0.9); }
+body.dark .theme-toggle { border-color: rgba(255,255,255,0.06); color:#e6eef8 }
+
+body.dark .about,
+body.dark .projects,
+body.dark .contact,
+body.dark .resume {
+  background: #0f1724;
+  color: #e6eef8;
+}
+
+
+body.dark .skills {
+  background: #071127;
+  color: #e6eef8;
+}
+
+body.dark .skills h2 {
+  color: #cfe7ff;
+}
+
+body.dark .project-card {
+  background: #071127;
+  color: #e6eef8;
+  box-shadow: 0 8px 24px rgba(2,6,23,0.6);
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+body.dark .project-card img {
+  filter: brightness(0.95) contrast(1.02);
+}
+
+body.dark .skill {
+  border-color: #6ee7b7;
+  background: rgba(255,255,255,0.02);
+  color: #e6eef8;
+}
+
+body.dark .contact-card {
+  background: #071127;
+  color: #e6eef8;
+  box-shadow: none;
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+body.dark footer {
+  background: linear-gradient(135deg,#0f1724,#071127);
+  color: #cfe7ff;
+}
